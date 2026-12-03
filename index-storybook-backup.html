@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     SEO — kept professional on purpose. The page LOOKS like a
+     storybook; the search result a recruiter sees should not.
+     When you get a domain, add canonical / og:url / og:image here.
+     ============================================================ -->
+<title>Preethi — On-Page SEO &amp; Content Writer | Coimbatore</title>
+<meta name="description" content="Preethi — On-Page SEO specialist and content writer based in Coimbatore. Computer Science graduate turning search intent into content that ranks.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Preethi">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Preethi — On-Page SEO &amp; Content Writer">
+<meta property="og:description" content="Computer Science graduate turning search intent into content that ranks. Based in Coimbatore.">
+<meta property="og:site_name" content="Preethi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Preethi — On-Page SEO &amp; Content Writer">
+<meta name="twitter:description" content="Computer Science graduate turning search intent into content that ranks.">
+
+<meta name="theme-color" content="#241610">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Preethi",
+  "jobTitle": "On-Page SEO Specialist & Content Writer",
+  "description": "On-Page SEO specialist and content writer. Computer Science and Engineering graduate based in Coimbatore.",
+  "email": "mailto:preethyy59@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+  "sameAs": ["https://www.linkedin.com/in/preethyy59"],
+  "knowsAbout": ["On-Page SEO", "Content Writing", "Keyword Research", "Search Intent", "Google Search Console", "Google Analytics 4", "Technical SEO"],
+  "worksFor": { "@type": "Organization", "name": "EethalNad IT Solutions" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Karpagam Academy of Higher Education" }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   TOKENS — enchanted twilight, chocolate & pink
+   ============================================================ */
+:root{
+  --sky-1:#241610;
+  --sky-2:#3a2318;
+  --sky-3:#6b4232;
+  --sky-4:#e8a9b0;      /* soft pink horizon glow */
+  --panel:rgba(46,28,20,.72);
+  --panel-solid:#2e1c14;
+  --cream:#fbeee6;
+  --cream-dim:#e7cabf;
+  --cream-faint:#c39a8c;
+  --gold:#f0c07a;
+  --magic:#ffc0a0;      /* warm peach glow */
+  --pink:#ffb3c7;
+  --violet:#cfa2df;     /* soft mauve */
+  --green:#f2a9bf;      /* warm rose */
+  --line:rgba(255,255,255,.13);
+  --display:'Cinzel',Georgia,'Times New Roman',serif;
+  --body:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --measure:44rem;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);font-weight:500;
+  color:var(--cream);background:var(--sky-1);
+  font-size:1.2rem;line-height:1.7;   /* Cormorant runs small — size up for comfortable reading */
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:var(--sky-1)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;top:-100px;left:1rem;z-index:200;background:var(--gold);color:var(--sky-1);padding:.7rem 1.2rem;border-radius:12px;font-weight:700;font-family:var(--display);transition:top .2s}
+.skip:focus{top:1rem}
+:focus-visible{outline:3px solid var(--magic);outline-offset:3px;border-radius:8px}
+
+/* ============================================================
+   SCENERY — fixed, parallax, behind everything
+   ============================================================ */
+.scene{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.sky{
+  position:absolute;inset:-10% 0 0;height:120%;
+  background:linear-gradient(180deg,var(--sky-1) 0%,var(--sky-2) 42%,var(--sky-3) 72%,var(--sky-4) 100%);
+  background-size:100% 200%;
+  animation:skyshift 26s ease-in-out infinite alternate;
+}
+@keyframes skyshift{0%{background-position:0 0}100%{background-position:0 30%}}
+
+.moon{
+  position:absolute;top:8%;right:14%;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle at 38% 35%,#fff8e6,#ffe6a8 55%,#f4c15e 100%);
+  box-shadow:0 0 60px 12px rgba(255,224,150,.5),0 0 140px 40px rgba(255,214,107,.25);
+  animation:breathe 7s ease-in-out infinite;
+}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+.cloud{
+  position:absolute;border-radius:100px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.05) 70%,transparent);
+  filter:blur(4px);
+}
+.c1{width:260px;height:70px;top:22%;left:-260px;animation:drift 42s linear infinite}
+.c2{width:180px;height:52px;top:38%;left:-180px;animation:drift 58s linear infinite 6s}
+.c3{width:320px;height:80px;top:14%;left:-320px;animation:drift 72s linear infinite 12s}
+@keyframes drift{to{transform:translateX(calc(100vw + 340px))}}
+
+.hills{position:absolute;left:-5%;right:-5%;bottom:0;background-repeat:repeat-x;background-position:bottom center;will-change:transform}
+.hills-3{height:46vh;background-size:1200px 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='300' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0,300 L0,150 C150,90 320,180 480,140 C660,95 820,175 1000,120 C1090,95 1160,130 1200,120 L1200,300 Z' fill='%237a4c39'/%3E%3C/svg%3E");opacity:.85}
+.hills-2{height:34vh;background-size:1000px 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='260' viewBox='0 0 1000 260' preserveAspectRatio='none'%3E%3Cpath d='M0,260 L0,150 C120,190 260,110 420,150 C560,185 700,120 860,160 C920,175 970,150 1000,158 L1000,260 Z' fill='%23543422'/%3E%3C/svg%3E")}
+.hills-1{height:24vh;background-size:900px 100%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='220' viewBox='0 0 900 220' preserveAspectRatio='none'%3E%3Cpath d='M0,220 L0,150 C140,180 280,120 460,160 C620,195 760,150 900,175 L900,220 Z' fill='%232e1c14'/%3E%3C/svg%3E")}
+
+#fx{position:fixed;inset:0;z-index:2;pointer-events:none}
+
+/* ============================================================
+   MANA BAR — reading progress
+   ============================================================ */
+.mana{position:fixed;top:0;left:0;height:4px;width:0;z-index:150;
+  background:linear-gradient(90deg,var(--magic),var(--violet),var(--pink),var(--gold));
+  box-shadow:0 0 14px var(--violet);transition:width .1s linear}
+
+/* ============================================================
+   NAV
+   ============================================================ */
+header{position:fixed;top:0;left:0;right:0;z-index:120;display:flex;justify-content:center;padding:1rem}
+.nav{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--panel);backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:100px;
+  padding:.45rem .55rem;box-shadow:0 10px 40px rgba(0,0,0,.35);
+  max-width:100%;
+}
+.brand{display:flex;align-items:center;gap:.5rem;font-family:var(--display);font-weight:700;
+  font-size:1rem;padding:.3rem .8rem;color:var(--cream)}
+.brand .spark{animation:spin 6s linear infinite;display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.nav a.lnk{
+  font-family:var(--display);font-weight:500;font-size:.9rem;color:var(--cream-dim);
+  padding:.45rem .95rem;border-radius:100px;transition:.25s;white-space:nowrap;
+}
+.nav a.lnk:hover{color:var(--cream);background:rgba(255,255,255,.08)}
+.nav a.lnk.on{color:var(--sky-1);background:var(--gold)}
+header.scrolled .nav{background:rgba(36,22,16,.88);box-shadow:0 14px 44px rgba(0,0,0,.55)}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+main{position:relative;z-index:10}
+section{padding:6rem 1.5rem;position:relative;scroll-margin-top:88px}
+.wrap{max-width:var(--measure);margin:0 auto;width:100%}
+
+.kicker{
+  font-family:var(--display);font-weight:600;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:.9rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.kicker::before{content:'✦';color:var(--pink)}
+
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,5vw,2.7rem);
+  line-height:1.2;letter-spacing:.03em;margin-bottom:1.4rem;color:#fff}
+
+.panel{
+  background:var(--panel);backdrop-filter:blur(16px);
+  border:1px solid var(--line);border-radius:28px;
+  padding:clamp(1.6rem,4vw,2.8rem);
+  box-shadow:0 24px 60px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.12);
+  position:relative;
+}
+.panel::after{
+  content:'';position:absolute;inset:0;border-radius:28px;pointer-events:none;
+  background:radial-gradient(120% 60% at 50% 0%,rgba(240,192,122,.12),transparent 60%);
+}
+
+.reveal{opacity:0;transform:translateY(30px) scale(.98);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:6rem}
+.hero .tale{font-family:var(--display);font-weight:500;color:var(--magic);letter-spacing:.2em;
+  text-transform:uppercase;font-size:.85rem;margin-bottom:1.2rem}
+.hero h1{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(2.8rem,12vw,6.4rem);line-height:1;letter-spacing:.03em;margin-bottom:1rem;
+  background:
+    linear-gradient(110deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.9) 50%,rgba(255,255,255,0) 62%),
+    linear-gradient(180deg,#fff 0%,var(--gold) 55%,var(--pink) 100%);
+  background-size:250% 100%,100% 100%;
+  background-position:130% 0,0 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 6px 26px rgba(240,192,122,.42));
+  animation:titlefloat 6s ease-in-out infinite, sheen 6.5s ease-in-out infinite 1.4s;
+}
+@keyframes titlefloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes sheen{0%{background-position:130% 0,0 0}40%,100%{background-position:-170% 0,0 0}}
+.hero .role{font-family:var(--display);font-weight:600;font-size:clamp(1.1rem,3.5vw,1.6rem);color:#fff;margin-bottom:1.2rem}
+.hero .tag{color:var(--cream-dim);max-width:34rem;margin:0 auto 2rem;font-size:1.1rem}
+.hero .place{display:inline-flex;align-items:center;gap:.5rem;color:var(--cream-faint);font-weight:600;font-size:.95rem;margin-bottom:2.4rem}
+.hero .place .pin{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 var(--green);animation:ping 2.2s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,179,199,.55)}70%{box-shadow:0 0 0 12px transparent}100%{box-shadow:0 0 0 0 transparent}}
+
+.wisp{position:relative;width:70px;height:80px;margin:0 auto 1.8rem;animation:bob 4s ease-in-out infinite}
+.wisp .body{position:absolute;inset:0;border-radius:50% 50% 48% 48%/60% 60% 40% 40%;
+  background:radial-gradient(circle at 40% 32%,#fff,var(--magic) 55%,#e0956a 100%);
+  box-shadow:0 0 30px 6px rgba(255,192,160,.55),0 10px 24px rgba(0,0,0,.3)}
+.wisp .eye{position:absolute;top:34%;width:8px;height:11px;border-radius:50%;background:#1a0f3e}
+.wisp .eye.l{left:28%}.wisp .eye.r{right:28%}
+.wisp .cheek{position:absolute;top:48%;width:9px;height:6px;border-radius:50%;background:var(--pink);opacity:.7}
+.wisp .cheek.l{left:20%}.wisp .cheek.r{right:20%}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+.actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  font-family:var(--display);font-weight:600;font-size:1rem;
+  padding:.85rem 1.8rem;border-radius:100px;cursor:pointer;border:2px solid transparent;
+  display:inline-flex;align-items:center;gap:.5rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),var(--pink));color:var(--sky-1);
+  box-shadow:0 10px 26px rgba(255,158,207,.4)}
+.btn-primary:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 34px rgba(255,158,207,.55)}
+.btn-ghost{background:rgba(255,255,255,.06);border-color:var(--line);color:var(--cream)}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--magic);color:#fff;box-shadow:0 12px 28px rgba(255,192,160,.30)}
+
+.scroll-hint{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);
+  font-family:var(--display);font-size:.8rem;color:var(--cream-faint);display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.scroll-hint::after{content:'❋';animation:bob 2.2s ease-in-out infinite;font-size:1.1rem;color:var(--gold)}
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+.about p{color:var(--cream-dim);margin-bottom:1.15rem}
+.about p:last-child{margin-bottom:0}
+.about strong{color:var(--gold);font-weight:700}
+
+/* ============================================================
+   CAPABILITIES — editorial index list (scannable, no card grid)
+   ============================================================ */
+.abilities{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ability{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1.5rem;
+  padding:1.5rem .5rem;border-bottom:1px solid var(--line);position:relative;
+  opacity:0;translate:0 20px;
+  transition:opacity .5s cubic-bezier(.2,.8,.2,1),translate .5s cubic-bezier(.2,.8,.2,1),
+             background .3s,padding .3s;
+}
+.ability.in{opacity:1;translate:0 0}
+.ability::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;
+  background:var(--gold);transform:scaleY(0);transform-origin:top;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.ability:hover{background:rgba(255,255,255,.035);padding-left:1.3rem}
+.ability:hover::before{transform:scaleY(1)}
+.ab-num{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1;
+  color:var(--cream-faint);font-variant-numeric:tabular-nums;min-width:2.6rem;transition:color .3s}
+.ability:hover .ab-num{color:var(--gold)}
+.ab-body h3{font-family:var(--display);font-weight:600;font-size:1.25rem;color:#fff;margin-bottom:.3rem}
+.ab-body p{color:var(--cream-dim);font-size:1.05rem;line-height:1.55;margin:0;max-width:52ch}
+.ab-icon{font-size:1.5rem;opacity:.45;transition:opacity .3s,transform .3s}
+.ability:hover .ab-icon{opacity:1;transform:scale(1.2) rotate(-8deg)}
+
+/* ============================================================
+   TOOLKIT — categorised, static
+   ============================================================ */
+.toolkit{margin-top:2.8rem;padding-top:2.2rem;border-top:1px solid var(--line)}
+.toolkit-title{font-family:var(--display);font-weight:600;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--cream-faint);margin-bottom:1.6rem;display:flex;align-items:center;gap:.6rem}
+.toolkit-title::before{content:'✦';color:var(--pink)}
+.tool-cats{display:grid;gap:1.3rem}
+.tool-cat{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;align-items:start}
+.tc-label{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--gold);padding-top:.5rem}
+.tool-cat ul{list-style:none;display:flex;flex-wrap:wrap;gap:.55rem;margin:0;padding:0}
+.tool-cat li{font-family:var(--body);font-weight:600;font-size:1rem;color:var(--cream);
+  background:rgba(255,255,255,.05);border:1px solid var(--line);padding:.4rem .85rem;border-radius:9px;
+  transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.tool-cat li:hover{transform:translateY(-3px);border-color:var(--gold);color:var(--gold);
+  box-shadow:0 8px 18px rgba(240,192,122,.22)}
+
+/* ============================================================
+   JOURNEY
+   ============================================================ */
+.journey{position:relative;padding-left:2.2rem}
+.journey::before{content:'';position:absolute;left:8px;top:12px;bottom:12px;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,var(--gold),var(--violet),transparent);
+  box-shadow:0 0 12px rgba(207,162,223,.5)}
+.stop{position:relative;padding-bottom:2.6rem}
+.stop:last-child{padding-bottom:0}
+.stop::before{content:'';position:absolute;left:-2.2rem;top:.35rem;width:19px;height:19px;border-radius:50%;
+  background:var(--sky-1);border:3px solid var(--violet);box-shadow:0 0 14px rgba(207,162,223,.7)}
+.stop.now::before{border-color:var(--gold);background:var(--gold);animation:ping 2.2s ease-out infinite}
+.stop .when{font-family:var(--display);font-weight:600;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem;display:flex;align-items:center;gap:.5rem}
+.stop h3{font-family:var(--display);font-weight:600;font-size:1.25rem;color:#fff;margin-bottom:.25rem}
+.stop .org{color:var(--magic);font-weight:600;margin-bottom:.6rem}
+.stop p{color:var(--cream-faint);font-size:.94rem;margin:0}
+
+/* ============================================================
+   PORTAL (contact)
+   ============================================================ */
+.contact{text-align:center}
+.portal{width:150px;height:150px;margin:0 auto 2rem;border-radius:50%;position:relative;display:grid;place-items:center}
+.portal .ring{position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg,var(--magic),var(--violet),var(--pink),var(--gold),var(--magic));
+  -webkit-mask:radial-gradient(circle,transparent 54%,#000 56%);mask:radial-gradient(circle,transparent 54%,#000 56%);
+  animation:spin 8s linear infinite;box-shadow:0 0 40px rgba(207,162,223,.5)}
+.portal .ring.b{inset:14px;animation:spin 5s linear infinite reverse;opacity:.7}
+.portal .core{font-size:2.6rem;animation:bob 4s ease-in-out infinite}
+.contact p{color:var(--cream-dim);max-width:32rem;margin:0 auto 2rem}
+.mail{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,4vw,1.7rem);
+  background:linear-gradient(135deg,var(--gold),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;
+  display:inline-block;margin-bottom:2rem;transition:transform .2s}
+.mail:hover{transform:scale(1.05)}
+
+footer{position:relative;z-index:10;text-align:center;padding:2.5rem 1.5rem 3.5rem;color:var(--cream-faint);font-size:.88rem}
+footer a{color:var(--gold);font-weight:600}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:640px){
+  .nav{gap:.1rem;padding:.4rem}
+  .nav .brand{padding:.3rem .5rem;font-size:.9rem}
+  .nav a.lnk{padding:.4rem .6rem;font-size:.8rem}
+  section{padding:4.5rem 1.2rem}
+  .ability{grid-template-columns:auto 1fr;gap:1rem;padding:1.2rem .3rem}
+  .ab-icon{display:none}
+  .tool-cat{grid-template-columns:1fr;gap:.5rem}
+  .tc-label{padding-top:0}
+}
+@media (max-width:420px){
+  .brand span.name{display:none}
+}
+
+/* ============================================================
+   REDUCED MOTION — everything settles into a calm, still scene
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .ability{opacity:1;translate:none}
+  .sky{background-position:0 0}
+  .cloud{display:none}
+}
+</style>
+</head>
+<body>
+
+<!--
+     Peeking at the source? Good instinct — it's where an SEO's real
+     work shows. Hand-written HTML, semantic headings, JSON-LD, no
+     framework, no build step. The storybook is paint; the structure
+     underneath is the point. — preethyy59@gmail.com
+-->
+
+<a href="#main" class="skip">Skip to content</a>
+<div class="mana" id="mana" aria-hidden="true"></div>
+
+<!-- SCENERY -->
+<div class="scene" aria-hidden="true">
+  <div class="sky"></div>
+  <div class="moon"></div>
+  <div class="cloud c1"></div>
+  <div class="cloud c2"></div>
+  <div class="cloud c3"></div>
+  <div class="hills hills-3" data-depth="0.10"></div>
+  <div class="hills hills-2" data-depth="0.20"></div>
+  <div class="hills hills-1" data-depth="0.34"></div>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- NAV -->
+<header>
+  <nav class="nav" aria-label="Sections">
+    <span class="brand"><span class="spark">✨</span><span class="name">Preethi</span></span>
+    <a class="lnk" href="#about">About</a>
+    <a class="lnk" href="#skills">Skills</a>
+    <a class="lnk" href="#journey">Journey</a>
+    <a class="lnk" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="wisp" aria-hidden="true">
+        <div class="body"></div>
+        <span class="eye l"></span><span class="eye r"></span>
+        <span class="cheek l"></span><span class="cheek r"></span>
+      </div>
+      <p class="tale">✦ The Tale of ✦</p>
+      <h1>Preethi</h1>
+      <p class="role">On-Page SEO &amp; Content Writer</p>
+      <p class="tag">A Computer Science graduate on a quest to make pages that search engines — and people — actually want to find. I write the words and tune the pages that lead them there.</p>
+      <p class="place"><span class="pin" aria-hidden="true"></span> Coimbatore, India</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Begin the quest ✦</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/preethyy59" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">scroll to explore</div>
+  </section>
+
+  <!-- ============ ABOUT ============
+       EDIT: this bio is written from your details — adjust the voice. -->
+  <section id="about" class="about">
+    <div class="wrap reveal">
+      <div class="panel">
+        <p class="kicker">Chapter One</p>
+        <h2>The Hero's Tale</h2>
+        <p>I'm an <strong>on-page SEO specialist and content writer</strong> based in Coimbatore. I came at search from the engineering side — a BE in Computer Science — so I read a page the way a crawler does before I read it the way a person does.</p>
+        <p>Right now I craft on-page SEO and content at <strong>EethalNad IT Solutions</strong>: keyword research, title and meta work, heading structure, internal linking, and the writing that has to carry all of it. To me the technical side and the words aren't separate quests — a perfectly optimised page nobody wants to read still loses the battle.</p>
+        <p>I'm early on this journey, and I'd rather say that plainly than pad it. What I carry into it is a CS foundation, a real curiosity for how ranking actually works, and the patience to do the unglamorous on-page work properly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============
+       An editorial index list. Skill names are real. -->
+  <section id="skills">
+    <div class="wrap reveal">
+      <div class="panel">
+        <p class="kicker">Chapter Two</p>
+        <h2>What I Do</h2>
+        <ol class="abilities">
+          <li class="ability">
+            <span class="ab-num">01</span>
+            <div class="ab-body">
+              <h3>On-Page SEO</h3>
+              <p>Title tags, meta descriptions, heading hierarchy, keyword placement and internal linking — the controllable surface of a page, done deliberately, not by checklist.</p>
+            </div>
+            <span class="ab-icon" aria-hidden="true">🎯</span>
+          </li>
+          <li class="ability">
+            <span class="ab-num">02</span>
+            <div class="ab-body">
+              <h3>Content Writing</h3>
+              <p>Blogs, landing copy and service pages written to answer the real question behind the keyword — never just to hit a word count.</p>
+            </div>
+            <span class="ab-icon" aria-hidden="true">✍️</span>
+          </li>
+          <li class="ability">
+            <span class="ab-num">03</span>
+            <div class="ab-body">
+              <h3>Keyword Research</h3>
+              <p>Finding what people actually type, what they mean by it, and which of those queries a page has a real chance of winning.</p>
+            </div>
+            <span class="ab-icon" aria-hidden="true">🔍</span>
+          </li>
+          <li class="ability">
+            <span class="ab-num">04</span>
+            <div class="ab-body">
+              <h3>Technical Foundations</h3>
+              <p>Indexing, sitemaps, robots directives, page speed and mobile rendering. A CS degree means I can read the markup, not just the report.</p>
+            </div>
+            <span class="ab-icon" aria-hidden="true">🛠️</span>
+          </li>
+          <li class="ability">
+            <span class="ab-num">05</span>
+            <div class="ab-body">
+              <h3>Search Analytics</h3>
+              <p>Search Console and GA4 to see which pages earn impressions, which earn clicks, and where the gap between those two is hiding.</p>
+            </div>
+            <span class="ab-icon" aria-hidden="true">📊</span>
+          </li>
+        </ol>
+
+        <!-- Toolkit — grouped by purpose.
+             EDIT — IMPORTANT: delete anything you haven't actually used. -->
+        <div class="toolkit">
+          <p class="toolkit-title">Toolkit</p>
+          <div class="tool-cats">
+            <div class="tool-cat">
+              <span class="tc-label">Analytics</span>
+              <ul><li>Google Search Console</li><li>GA4</li><li>PageSpeed Insights</li></ul>
+            </div>
+            <div class="tool-cat">
+              <span class="tc-label">Research</span>
+              <ul><li>Semrush</li><li>Ahrefs</li><li>Keyword Planner</li></ul>
+            </div>
+            <div class="tool-cat">
+              <span class="tc-label">Technical</span>
+              <ul><li>Screaming Frog</li><li>Schema.org</li><li>HTML</li><li>CSS</li></ul>
+            </div>
+            <div class="tool-cat">
+              <span class="tc-label">Content &amp; CMS</span>
+              <ul><li>WordPress</li><li>Yoast</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============
+       EDIT: add your start month at EethalNad when you have it. -->
+  <section id="journey">
+    <div class="wrap reveal">
+      <div class="panel">
+        <p class="kicker">Chapter Three</p>
+        <h2>The Journey So Far</h2>
+        <div class="journey">
+          <div class="stop now">
+            <p class="when">✦ Current Realm · Now</p>
+            <h3>On-Page SEO &amp; Content Writer</h3>
+            <p class="org">EethalNad IT Solutions</p>
+            <p>Keyword research, on-page optimisation and content writing — title and meta work, heading structure, internal linking, and the copy that sits on top of it.</p>
+          </div>
+          <div class="stop">
+            <p class="when">Where it began · 2022 — 2026</p>
+            <h3>BE Computer Science &amp; Engineering</h3>
+            <p class="org">Karpagam Academy of Higher Education</p>
+            <p>Four years of engineering fundamentals — and the realisation somewhere along the way that I cared more about why pages rank than why they compile.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <div class="wrap reveal">
+      <div class="portal" aria-hidden="true">
+        <span class="ring"></span><span class="ring b"></span>
+        <span class="core">✨</span>
+      </div>
+      <p class="kicker" style="justify-content:center">The Final Page</p>
+      <h2>Summon Me</h2>
+      <p>Open to SEO and content roles. Got a page that won't rank? Send me the URL and I'll tell you what I'd change.</p>
+      <a class="mail" href="mailto:preethyy59@gmail.com">preethyy59@gmail.com</a>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:preethyy59@gmail.com">Send a message ✦</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/preethyy59" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="yr">2026</span> Preethi · Written in the twilight of Coimbatore ✦ <a href="https://www.linkedin.com/in/preethyy59" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Fireflies + cursor sparkle trail ---------- */
+  var canvas = document.getElementById('fx');
+  var ctx = canvas.getContext('2d');
+  var W, H, dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var flies = [], sparks = [];
+  var COLORS = ['240,192,122', '255,179,199', '255,169,135', '207,162,223', '251,238,230'];
+
+  function rand(a, b){ return a + Math.random() * (b - a); }
+
+  function sizeCanvas(){
+    W = canvas.width = Math.floor(innerWidth * dpr);
+    H = canvas.height = Math.floor(innerHeight * dpr);
+    canvas.style.width = innerWidth + 'px';
+    canvas.style.height = innerHeight + 'px';
+  }
+
+  function makeFlies(){
+    flies = [];
+    var n = Math.round(Math.min(innerWidth, 1400) / 22);
+    for (var i = 0; i < n; i++){
+      flies.push({
+        x: Math.random() * W, y: Math.random() * H,
+        r: rand(1, 2.6) * dpr,
+        vx: rand(-.15, .15) * dpr, vy: rand(-.15, .15) * dpr,
+        tw: Math.random() * Math.PI * 2, tws: rand(.01, .03),
+        c: COLORS[(Math.random() * COLORS.length) | 0]
+      });
+    }
+  }
+
+  function frame(){
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < flies.length; i++){
+      var f = flies[i];
+      f.x += f.vx; f.y += f.vy; f.tw += f.tws;
+      if (f.x < 0) f.x += W; if (f.x > W) f.x -= W;
+      if (f.y < 0) f.y += H; if (f.y > H) f.y -= H;
+      var a = 0.35 + Math.sin(f.tw) * 0.35;
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(' + f.c + ',' + a + ')';
+      ctx.shadowBlur = 12 * dpr; ctx.shadowColor = 'rgba(' + f.c + ',' + a + ')';
+      ctx.fill();
+    }
+    ctx.shadowBlur = 0;
+
+    for (var j = sparks.length - 1; j >= 0; j--){
+      var s = sparks[j];
+      s.x += s.vx; s.y += s.vy; s.vy += 0.04 * dpr; s.life -= 0.02;
+      if (s.life <= 0){ sparks.splice(j, 1); continue; }
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r * s.life, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(' + s.c + ',' + s.life + ')';
+      ctx.shadowBlur = 10 * dpr; ctx.shadowColor = 'rgba(' + s.c + ',' + s.life + ')';
+      ctx.fill();
+    }
+    ctx.shadowBlur = 0;
+    requestAnimationFrame(frame);
+  }
+
+  var lastSpark = 0;
+  function trail(e){
+    var now = e.timeStamp || 0;
+    if (now - lastSpark < 28) return;
+    lastSpark = now;
+    var x = e.clientX * dpr, y = e.clientY * dpr;
+    for (var k = 0; k < 2; k++){
+      sparks.push({
+        x: x, y: y, r: rand(1.5, 3.5) * dpr,
+        vx: rand(-.8, .8) * dpr, vy: rand(-1, .2) * dpr,
+        life: 1, c: COLORS[(Math.random() * COLORS.length) | 0]
+      });
+    }
+    if (sparks.length > 160) sparks.splice(0, sparks.length - 160);
+  }
+
+  if (!reduced){
+    sizeCanvas(); makeFlies();
+    addEventListener('resize', function(){ sizeCanvas(); makeFlies(); });
+    addEventListener('pointermove', trail, { passive: true });
+    requestAnimationFrame(frame);
+  }
+
+  /* ---------- Parallax scenery (scroll + pointer) ---------- */
+  var layers = [].slice.call(document.querySelectorAll('[data-depth]'));
+  var mx = 0, my = 0, sy = 0, ticking = false;
+  function applyParallax(){
+    layers.forEach(function(el){
+      var d = parseFloat(el.dataset.depth);
+      var tx = mx * d * 40;
+      var ty = my * d * 24 - sy * d;
+      el.style.transform = 'translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px)';
+    });
+    ticking = false;
+  }
+  function requestParallax(){ if (!ticking){ ticking = true; requestAnimationFrame(applyParallax); } }
+
+  if (!reduced){
+    addEventListener('pointermove', function(e){
+      mx = (e.clientX / innerWidth - .5) * 2;
+      my = (e.clientY / innerHeight - .5) * 2;
+      requestParallax();
+    }, { passive: true });
+  }
+
+  /* ---------- Mana bar + scroll parallax + sticky nav ---------- */
+  var mana = document.getElementById('mana');
+  var headerEl = document.querySelector('header');
+  function onScroll(){
+    sy = scrollY;
+    var max = document.documentElement.scrollHeight - innerHeight;
+    mana.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+    headerEl.classList.toggle('scrolled', scrollY > 30);
+    if (!reduced) requestParallax();
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Reveal on scroll ---------- */
+  if (!reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---------- Active nav link ---------- */
+  var links = [].slice.call(document.querySelectorAll('.nav a.lnk'));
+  var navObs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+    });
+  }, { threshold: 0.4 });
+  ['about','skills','journey','contact'].forEach(function(id){
+    var el = document.getElementById(id); if (el) navObs.observe(el);
+  });
+
+  /* ---------- Premium micro-interactions ---------- */
+  var fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var abilities = [].slice.call(document.querySelectorAll('.ability'));
+
+  if (reduced){
+    abilities.forEach(function(a){ a.classList.add('in'); });
+  } else {
+    var abIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var idx = abilities.indexOf(e.target);
+        setTimeout(function(){ e.target.classList.add('in'); }, Math.max(0, idx) * 80);
+        abIO.unobserve(e.target);
+      });
+    }, { threshold: 0.25 });
+    abilities.forEach(function(a){ abIO.observe(a); });
+  }
+
+  if (!reduced && fine){
+    [].slice.call(document.querySelectorAll('.btn-primary')).forEach(function(btn){
+      btn.addEventListener('pointermove', function(e){
+        var r = btn.getBoundingClientRect();
+        var x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+        btn.style.transform = 'translate(' + (x * .25).toFixed(1) + 'px,' + (y * .35).toFixed(1) + 'px) scale(1.04)';
+      });
+      btn.addEventListener('pointerleave', function(){ btn.style.transform = ''; });
+    });
+  }
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

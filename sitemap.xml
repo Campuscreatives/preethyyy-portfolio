@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  REPLACE-WITH-YOUR-DOMAIN below before deploying, and update <lastmod>.
+  Search engines ignore sitemap URLs that aren't on the same host as the
+  sitemap itself, so this file does nothing until the domain is real.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://REPLACE-WITH-YOUR-DOMAIN/</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

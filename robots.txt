@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# REPLACE-WITH-YOUR-DOMAIN before deploying. This line does nothing
+# until it points at the host the site actually lives on.
+# Sitemap: https://REPLACE-WITH-YOUR-DOMAIN/sitemap.xml
